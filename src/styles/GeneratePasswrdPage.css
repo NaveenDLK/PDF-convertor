@@ -1,0 +1,240 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+/* ===== Wrapper & Title ===== */
+.genpass-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.genpass-title {
+  text-align: center;
+  width: 100%;
+  margin-top: 35px;
+  margin-bottom: 30px;
+}
+.genpass-title h1 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+}
+.genpass-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ===== Card ===== */
+.genpass-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  max-width: 600px;
+  width: 100%;
+  padding: 30px;
+  text-align: center;
+  transition: 0.3s ease;
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== Inputs ===== */
+.genpass-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: center; /* center all inputs */
+}
+
+.genpass-inputs label {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.genpass-inputs input[type="number"] {
+  padding: 6px 12px;
+  width: 100px;
+  margin-left: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* ===== Buttons ===== */
+.genpass-btn {
+  padding: 14px 28px;
+  background-color: #06c000;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+  width: 100%;
+  max-width: 300px;
+}
+.genpass-btn:hover {
+  background-color: #00b86b;
+}
+
+/* ===== Result ===== */
+.genpass-result {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.genpass-box {
+  border: 2px dashed #06c000;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+  word-break: break-all;
+  text-align: center;
+  background: #f0fff0;
+}
+.genpass-copy-btn {
+  padding: 10px 18px;
+  border: none;
+  background: #06c000;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.genpass-copy-btn:hover {
+  background: #00b86b;
+}
+.genpass-copy-btn.copied {
+  background: #00b86b;
+  transform: scale(1.15);
+}
+
+/* ===== Image ===== */
+.genpass-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1 1 250px;
+}
+.genpass-image img {
+  max-width: 325px;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* ===== Popup ===== */
+.genpass-popup-overlay {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index:2000;
+  padding:20px;
+}
+.genpass-popup-box {
+  background:#fff;
+  padding:30px;
+  border-radius:14px;
+  text-align:center;
+  width:100%;
+  max-width:360px;
+  box-shadow:0 6px 16px rgba(0,0,0,0.3);
+}
+.genpass-popup-loading-gif {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 15px;
+}
+.genpass-popup-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #06c000;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+.genpass-popup-btn:hover {
+  background: #00b86b;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .genpass-wrapper {
+    padding: 30px;
+    gap: 30px;
+  }
+  .genpass-card, .genpass-image {
+    flex: 1 1 100%;
+  }
+  .genpass-image img {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .genpass-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  .genpass-card {
+    padding: 20px;
+  }
+  .genpass-image img {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .genpass-inputs input[type="number"] {
+    width: 80px;
+    margin-left: 0;
+  }
+  .genpass-btn {
+    max-width: 100%;
+  }
+  .genpass-result {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .genpass-copy-btn {
+    width: 100%;
+  }
+  .genpass-image img {
+    max-width: 200px;
+  }
+  .genpass-wrapper {
+    padding: 15px;
+  }
+  .genpass-image{
+    align-items: center;
+    margin-left: 70px;
+  }
+}

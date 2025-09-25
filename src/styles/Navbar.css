@@ -1,0 +1,290 @@
+/* =========================
+   Navbar Styles
+========================= */
+
+/* Reset font consistency */
+* {
+  font-family: "Arial", sans-serif;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 15px;
+  color: #222;
+}
+
+/* Logo */
+.nav-logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  
+}
+
+
+
+.logo-pdf {
+  color: #e63946;
+  font-size: 24px;
+}
+
+/* Center nav links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 0 auto;
+  color: #000000;
+  margin-left: 85px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #06c000;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown button with arrow */
+.dropbtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropbtn .arrow {
+  transition: transform 0.3s ease;
+}
+
+.dropbtn.active .arrow {
+  transform: rotate(180deg); /* ✅ rotate arrow when open */
+}
+
+/* Dropdown menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px 25px; /* ✅ more spacing */
+  border-radius: 6px;
+  z-index: 1000;
+  min-width: 420px;   /* wide enough for 2 columns */
+  display: flex;
+  gap: 60px;          /* ✅ more space between groups */
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+/* Dropdown menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;                     /* position from center */
+  transform: translateX(-50%);   /* shift back half width */
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px 25px;
+  border-radius: 10px;           /* ✅ rounded corners */
+  z-index: 1000;
+  min-width: 420px;
+  display: flex;
+  gap: 60px;
+  margin-top: 2rem;
+}
+/* Single-column dropdown (for PDF Tools) */
+.dropdown-content.single-col {
+  flex-direction: column;   /* stack items vertically */
+  gap: 10px;                /* spacing between items */
+  min-width: 220px;         /* smaller than convert menu */
+  padding: 15px 20px;
+}
+
+
+/* Dropdown group (columns) */
+.dropdown-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* ✅ bigger gap between items */
+}
+
+.dropdown-group h4 {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px; /* ✅ extra space below heading */
+  color: #555;
+  text-transform: uppercase;
+}
+
+/* Menu items inside dropdown */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #222;
+  white-space: nowrap; /* ✅ keeps text in one line */
+  padding: 3px 0;      /* ✅ breathing room */
+}
+
+.menu-item:hover {
+  color: #06c000;
+}
+
+/* Icon colors */
+.icon.word { color: #2a56d2; }
+.icon.ppt { color: #d24726; }
+.icon.excel { color: #217346; }
+.icon.html { color: #e44d26; }
+.icon.image { color: #f4b400; }
+
+/* PDF Tools Icon Colors */
+.icon.scissor { color: #ff5722; }     /* Merge / Split */
+.icon.compress { color: #9c27b0; }    /* Compress */
+.icon.page { color: #607d8b; }        /* Remove/Extract Pages */
+.icon.organize { color: #3f51b5; }    /* Organize */
+.icon.repair { color: #795548; }      /* Repair */
+.icon.ocr { color: #009688; }         /* OCR */
+.icon.rotate { color: #ff9800; }      /* Rotate */
+.icon.watermark-add { color: #03a9f4; } /* Add Watermark */
+.icon.watermark-remove { color: #e91e63; } /* Remove Watermark */
+.icon.crop { color: #8bc34a; }        /* Crop */
+.icon.edit { color: #673ab7; }        /* Edit */
+.icon.unlock { color: #ff1744; }      /* Unlock */
+.icon.protect { color: #4caf50; }     /* Protect */
+
+
+/* Auth buttons */
+.nav-auth {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.login-btn {
+  text-decoration: none;
+  color: #222;
+  font-weight: 400;
+}
+
+.signup-btn {
+  text-decoration: none;
+  color: #fff;
+  background: #06c000;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #00b86b;
+}
+
+/* Hamburger for mobile */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.bar {
+  height: 3px;
+  width: 25px;
+  background: #3b3b3b;
+  border-radius: 5px;
+}
+
+/* Mobile menu open */
+.nav-links.open {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  background: #fff;
+  padding: 15px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  gap: 15px;
+  align-items: flex-start;
+  z-index: 999;
+}
+
+.nav-links.open .dropdown-content {
+  flex-direction: column;
+  gap: 15px;
+  min-width: unset;
+  padding: 10px 0;
+  box-shadow: none;
+}
+
+.nav-links.open .menu-item {
+  padding: 6px 10px;
+}
+
+/* Auth buttons in mobile */
+.nav-auth.open {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 20px;
+}
+
+/* =========================
+   Responsive Breakpoints
+========================= */
+@media (max-width: 900px) {
+  .nav-links,
+  .nav-auth {
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-auth.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}

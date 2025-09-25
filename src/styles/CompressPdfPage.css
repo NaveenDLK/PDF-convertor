@@ -1,0 +1,286 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.merge-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  gap: 40px;
+}
+
+/* === Popup Overlay === */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+/* === Popup Box === */
+.popup-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  animation: popup-anim 0.3s ease-out;
+}
+
+.popup-box p {
+  margin: 10px 0 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* === Loading GIF inside popup === */
+.popup-loading-gif {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+/* === Popup Button === */
+.popup-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #06c000; /* 🔥 Orange for compress */
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.popup-btn:hover {
+  background: #00b86b;
+}
+
+@keyframes popup-anim {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* === Page Title === */
+.page-title {
+  text-align: center;
+  margin-top: 35px;
+  margin-bottom: 30px;
+}
+.page-title h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+}
+.page-title h3 {
+  font-size: 16px;
+  color: #666;
+}
+
+/* === Card only for form === */
+.merge-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  max-width: 600px;
+  width: 100%;
+  padding: 30px;
+  text-align: center;
+}
+
+.merge-content {
+  flex: 1;
+}
+
+.custom-file-upload {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fffffe;
+  border: 1px solid #06c000;
+  border-radius: 12px;
+  padding: 12px 16px;
+  width: 100%;
+  max-width: 450px;
+  margin: 20px auto;
+  font-size: 16px;
+  font-weight: bold;
+}
+.file-text {
+  color: #444;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 70%;
+}
+.file-btn {
+  background: #06c000;
+  border: 2px solid #222;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #fff;
+}
+.file-btn:hover {
+  background:#00b86b;
+}
+.hidden-input {
+  display: none;
+}
+
+/* === File List === */
+.file-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  width: 74%;
+  margin-left:60px;
+}
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 12px;
+  margin: 6px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-right: -40px;
+}
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* === Buttons === */
+.merge-btn {
+  padding: 14px 28px;
+  background-color: #06c000; /* 🔥 orange for compress */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+.merge-btn:hover {
+  background-color: #00b86b;
+}
+
+.download-link {
+  display: block;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #06c000;
+  text-decoration: none;
+}
+.download-link:hover {
+  text-decoration: underline;
+}
+
+/* === Left image outside card === */
+.merge-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.merge-image img {
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+}
+/* === Popup Box Responsive === */
+.popup-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  width: 90%;            /* ✅ shrink to fit screen */
+  max-width: 360px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  animation: popup-anim 0.3s ease-out;
+}
+
+/* === Loading GIF === */
+.popup-loading-gif {
+  width: 100px;
+  height: 100px;
+  max-width: 60%;        /* ✅ scale down on small screens */
+  max-height: 60%;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+/* ✅ Responsive */
+@media (max-width: 1024px) {
+  .merge-image img {
+    max-width: 320px;
+  }
+}
+@media (max-width: 768px) {
+  .merge-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  .merge-card {
+    padding: 20px;
+  }
+  .merge-image img {
+    max-width: 280px;
+  }
+}
+@media (max-width: 480px) {
+  .file-btn {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+  .merge-btn {
+    width: 100%;
+  }
+  .custom-file-upload{
+    width: 90%;
+  }
+  .file-list{
+   width: 90%;
+    margin-left: -5px;
+  }
+  .popup-box {
+    padding: 20px;
+    max-width: 260px;   /* ✅ smaller popup on mobile */
+  }
+  .popup-loading-gif {
+    width: 70px;
+    height: 70px;
+  }
+  .popup-box p {
+    font-size: 14px;    /* ✅ text fits */
+  }
+  .popup-btn {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+}

@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+/* === Wrapper === */
+.rotatepdf-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  gap: 40px;
+}
+
+/* === Page Title === */
+.rotatepdf-title {
+  text-align: center;
+  margin-top: 35px;
+  margin-bottom: 30px;
+}
+.rotatepdf-title h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+}
+.rotatepdf-subtitle {
+  font-size: 16px;
+  color: #666;
+}
+
+/* === Card === */
+.rotatepdf-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  max-width: 600px;
+  width: 100%;
+  padding: 30px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+.rotatepdf-card.active {
+  border: 2px dashed #06c000;
+  background-color: #f0fff5;
+}
+
+.rotatepdf-content { flex: 1; }
+
+/* === File Upload === */
+.rotatepdf-file-upload {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #06c000;
+  border-radius: 12px;
+  padding: 12px 16px;
+  width: 100%;
+  max-width: 450px;
+  margin: 20px auto;
+  font-size: 16px;
+  font-weight: bold;
+}
+.rotatepdf-file-text {
+  color: #444;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 70%;
+}
+.rotatepdf-file-btn {
+  background: #06c000;
+  border: 2px solid #222;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #fff;
+}
+.rotatepdf-file-btn:hover { background: #00b86b; }
+.rotatepdf-hidden-input { display: none; }
+
+/* === Angle Selector === */
+.rotatepdf-angle {
+  margin: 15px 0;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.rotatepdf-angle select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #06c000;
+}
+
+/* === File List === */
+.rotatepdf-file-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  width: 80%;
+  margin-left: 60px;
+}
+.rotatepdf-file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 12px;
+  margin: 6px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+.rotatepdf-remove-btn {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* === Buttons === */
+.rotatepdf-btn {
+  padding: 14px 28px;
+  background-color: #06c000;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+.rotatepdf-btn:hover { background-color: #00b86b; }
+
+.rotatepdf-download-link {
+  display: block;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #06c000;
+  text-decoration: none;
+}
+.rotatepdf-download-link:hover { text-decoration: underline; }
+
+/* === Popup === */
+.rotatepdf-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 20px;
+}
+.rotatepdf-popup-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+.rotatepdf-popup-loading-gif {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 15px;
+}
+.rotatepdf-popup-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #06c000;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+.rotatepdf-popup-btn:hover { background: #00b86b; }
+
+/* === Image === */
+.rotatepdf-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rotatepdf-image img {
+  max-width: 330px;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .rotatepdf-wrapper { flex-direction: column; text-align: center; gap: 20px; padding: 20px; }
+  .rotatepdf-card { padding: 20px; }
+  .rotatepdf-image img { max-width: 280px; }
+}
+@media (max-width: 480px) {
+  .rotatepdf-file-btn { font-size: 14px; padding: 6px 12px; }
+  .rotatepdf-btn { width: 100%; }
+  .rotatepdf-file-upload { border: none; margin-left: -15px; }
+  .rotatepdf-file-list { margin-left: 0; width: 100%; }
+  .rotatepdf-popup-overlay { margin-left: -20px; }
+}
